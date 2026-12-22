@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">MyPortfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <p class="eyebrow">PYTHON & WEB DEVELOPMENT</p>
+      <h1>Hello, I'm <span>[Your Name]</span></h1>
+      <p class="intro">A fresher interested in building useful applications with Python, HTML, CSS and JavaScript.</p>
+      <a class="button" href="#projects">View Projects</a>
+    </section>
+
+    <section class="section container" id="about">
+      <h2>About Me</h2>
+      <p>Write a short introduction about your education, learning journey and career interests here. Keep the information accurate and relevant to the role you are applying for.</p>
+    </section>
+
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="skill-list">
+          <span>Python</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Flask</span><span>Git & GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <h2>Projects</h2>
+      <article class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive portfolio website presenting profile information, technical skills, projects and a contact form.</p>
+        <p class="tech">Technologies: Python, Flask, HTML, CSS, JavaScript</p>
+      </article>
+      <article class="project-card">
+        <h3>Python To-Do List Application</h3>
+        <p>A task management application to create, view, update and delete daily tasks.</p>
+        <p class="tech">Technologies: Python, Flask, HTML, CSS, JavaScript</p>
+      </article>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container narrow">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+          <label for="name">Name</label><input id="name" name="name" required>
+          <label for="email">Email</label><input id="email" name="email" type="email" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea>
+          <button class="button" type="submit">Submit</button>
+          <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><p>© <span id="year"></span> [Your Name]. Built with Python and web technologies.</p></footer>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
